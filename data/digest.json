@@ -1,6 +1,52 @@
 {
  "days": [
   {
+   "date": "2026-11-29",
+   "reviewed": 15,
+   "articles": [
+    {
+     "pmid": "43103199",
+     "title": "Modified Cunningham technique compared with the standard Cunningham technique for acute anterior shoulder dislocation: a prospective randomized study",
+     "journal": "Am J Emerg Med",
+     "journal_full": "The American journal of emergency medicine",
+     "study_type": "RCT",
+     "topic": "Trauma",
+     "doi": "10.1016/j.ajem.2026.11.009",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43103199/"
+    },
+    {
+     "pmid": "43103043",
+     "title": "Whole blood versus component therapy for traumatic hemorrhage: A systematic review and meta-analysis of randomized trials",
+     "journal": "Injury",
+     "journal_full": "Injury",
+     "study_type": "Meta-analysis",
+     "topic": "Trauma",
+     "doi": "10.1016/j.injury.2026.113910",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43103043/"
+    },
+    {
+     "pmid": "43103198",
+     "title": "Sepsis response team architecture in the emergency department: A systematic review of process reliability and patient outcomes",
+     "journal": "Am J Emerg Med",
+     "journal_full": "The American journal of emergency medicine",
+     "study_type": "Systematic review",
+     "topic": "Sepsis & Infection",
+     "doi": "10.1016/j.ajem.2026.11.031",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43103198/"
+    },
+    {
+     "pmid": "43104539",
+     "title": "Association between fentanyl use and mortality during prehospital emergency anaesthesia in traumatic brain injury - a retrospective cohort study",
+     "journal": "Scand J Trauma Resusc Emerg Med",
+     "journal_full": "Scandinavian journal of trauma, resuscitation and emergency medicine",
+     "study_type": "Retrospective cohort",
+     "topic": "Prehospital & EMS",
+     "doi": "10.1186/s13049-026-01667-5",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43104539/"
+    }
+   ]
+  },
+  {
    "date": "2026-11-28",
    "reviewed": 17,
    "articles": [
@@ -525,5 +571,5 @@
    ]
   }
  ],
- "updated": "2026-11-28T03:46+00:00"
+ "updated": "2026-11-29T03:46+00:00"
 }
