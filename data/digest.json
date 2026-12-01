@@ -1,6 +1,52 @@
 {
  "days": [
   {
+   "date": "2026-12-01",
+   "reviewed": 14,
+   "articles": [
+    {
+     "pmid": "43108485",
+     "title": "How Does Using POCUS Impact the Care of Children With Pulled Elbow in the Pediatric Emergency Department: A Multicenter Retrospective Observational Study",
+     "journal": "Pediatr Emerg Care",
+     "journal_full": "Pediatric emergency care",
+     "study_type": "Cohort study",
+     "topic": "Ultrasound",
+     "doi": "10.1097/PEC.0000000000003756",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43108485/"
+    },
+    {
+     "pmid": "43111830",
+     "title": "World Health Organization Emergency Care Toolkit Implementation in Ethiopian Hospitals: A Stepped-Wedge Cluster Randomized Clinical Trial",
+     "journal": "JAMA Netw Open",
+     "journal_full": "JAMA network open",
+     "study_type": "RCT (stepped-wedge cluster)",
+     "topic": "ED Operations",
+     "doi": "10.1001/jamanetworkopen.2026.44110",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43111830/"
+    },
+    {
+     "pmid": "43111169",
+     "title": "Diagnostic accuracy of artificial intelligence-assisted radiographic detection of pediatric elbow fractures: A systematic review and meta-analysis",
+     "journal": "Injury",
+     "journal_full": "Injury",
+     "study_type": "Meta-analysis",
+     "topic": "Diagnostics",
+     "doi": "10.1016/j.injury.2026.113941",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43111169/"
+    },
+    {
+     "pmid": "43108045",
+     "title": "The association of annual and daily volume with in-hospital mortality in Dutch and Danish Emergency Departments",
+     "journal": "Scand J Trauma Resusc Emerg Med",
+     "journal_full": "Scandinavian journal of trauma, resuscitation and emergency medicine",
+     "study_type": "Cohort study",
+     "topic": "ED Operations",
+     "doi": "10.1186/s13049-026-01687-1",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43108045/"
+    }
+   ]
+  },
+  {
    "date": "2026-11-29",
    "reviewed": 15,
    "articles": [
@@ -571,5 +617,5 @@
    ]
   }
  ],
- "updated": "2026-11-29T03:46+00:00"
+ "updated": "2026-12-01T03:46+00:00"
 }
