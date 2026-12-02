@@ -1,6 +1,52 @@
 {
  "days": [
   {
+   "date": "2026-12-02",
+   "reviewed": 13,
+   "articles": [
+    {
+     "pmid": "43117731",
+     "title": "Prehospital Pharmacologic Bundle Adherence and Outcomes in Suspected ST-Segment Elevation Myocardial Infarction",
+     "journal": "JAMA Netw Open",
+     "journal_full": "JAMA network open",
+     "study_type": "Registry cohort (statewide)",
+     "topic": "Prehospital & EMS",
+     "doi": "10.1001/jamanetworkopen.2026.46692",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43117731/"
+    },
+    {
+     "pmid": "43117733",
+     "title": "Educational Video and Telecare for Acute Musculoskeletal Pain in Older Adults: A Randomized Clinical Trial",
+     "journal": "JAMA Netw Open",
+     "journal_full": "JAMA network open",
+     "study_type": "RCT",
+     "topic": "Analgesia & Sedation",
+     "doi": "10.1001/jamanetworkopen.2026.46620",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43117733/"
+    },
+    {
+     "pmid": "43117132",
+     "title": "Biomedical Prevention of HIV and Sexually Transmitted Infections: 2026 Recommendations of the International Antiviral Society-USA Panel",
+     "journal": "JAMA",
+     "journal_full": "JAMA",
+     "study_type": "Guideline",
+     "topic": "Sepsis & Infection",
+     "doi": "10.1001/jama.2026.19750",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43117132/"
+    },
+    {
+     "pmid": "43117769",
+     "title": "Emergency department visits for alleged spiking: a prospective analytical study",
+     "journal": "Clin Toxicol (Phila)",
+     "journal_full": "Clinical toxicology (Philadelphia, Pa.)",
+     "study_type": "Prospective multicenter observational",
+     "topic": "Toxicology",
+     "doi": "10.1080/15563650.2026.2756374",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43117769/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-01",
    "reviewed": 14,
    "articles": [
@@ -617,5 +663,5 @@
    ]
   }
  ],
- "updated": "2026-12-01T03:46+00:00"
+ "updated": "2026-12-02T03:46+00:00"
 }
