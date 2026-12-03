@@ -1,6 +1,52 @@
 {
  "days": [
   {
+   "date": "2026-12-03",
+   "reviewed": 21,
+   "articles": [
+    {
+     "pmid": "43118777",
+     "title": "C-reactive protein may be used to identify emergency department patients with suspected sepsis at low risk of bloodstream infection: A multicenter retrospective cohort study",
+     "journal": "Am J Emerg Med",
+     "journal_full": "The American journal of emergency medicine",
+     "study_type": "Cohort study",
+     "topic": "Sepsis & Infection",
+     "doi": "10.1016/j.ajem.2026.11.026",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43118777/"
+    },
+    {
+     "pmid": "43120395",
+     "title": "Diagnostic performance of procalcitonin for differentiating infectious and non-infectious conditions in emergency department patients with reduced kidney function",
+     "journal": "BMC Emerg Med",
+     "journal_full": "BMC emergency medicine",
+     "study_type": "Diagnostic accuracy (prospective)",
+     "topic": "Diagnostics",
+     "doi": "10.1186/s12873-026-01771-w",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43120395/"
+    },
+    {
+     "pmid": "43118775",
+     "title": "Severe aortic stenosis: A narrative review for the emergency clinician",
+     "journal": "Am J Emerg Med",
+     "journal_full": "The American journal of emergency medicine",
+     "study_type": "Review",
+     "topic": "Cardiology",
+     "doi": "10.1016/j.ajem.2026.11.012",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43118775/"
+    },
+    {
+     "pmid": "43122581",
+     "title": "Clinical effects of ranolazine overdose: a retrospective poison center case series",
+     "journal": "Clin Toxicol (Phila)",
+     "journal_full": "Clinical toxicology (Philadelphia, Pa.)",
+     "study_type": "Case series",
+     "topic": "Toxicology",
+     "doi": "10.1080/15563650.2026.2769044",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43122581/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-02",
    "reviewed": 13,
    "articles": [
@@ -663,5 +709,5 @@
    ]
   }
  ],
- "updated": "2026-12-02T03:46+00:00"
+ "updated": "2026-12-03T03:46+00:00"
 }
