@@ -1,6 +1,52 @@
 {
  "days": [
   {
+   "date": "2026-12-04",
+   "reviewed": 11,
+   "articles": [
+    {
+     "pmid": "43125917",
+     "title": "2026 guideline updates for acute pulmonary embolism",
+     "journal": "Am J Emerg Med",
+     "journal_full": "The American journal of emergency medicine",
+     "study_type": "Guideline review",
+     "topic": "Cardiology",
+     "doi": "10.1016/j.ajem.2026.11.033",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43125917/"
+    },
+    {
+     "pmid": "43126568",
+     "title": "Emergency department visits due to cannabis and risk of subsequent visits for falls: population based cohort study",
+     "journal": "BMJ",
+     "journal_full": "BMJ (Clinical research ed.)",
+     "study_type": "Cohort study",
+     "topic": "Geriatrics",
+     "doi": "10.1136/bmj-2026-101251",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43126568/"
+    },
+    {
+     "pmid": "43125918",
+     "title": "Unplanned care escalation or death during emergency department-initiated hospital-at-home for acute infections",
+     "journal": "Am J Emerg Med",
+     "journal_full": "The American journal of emergency medicine",
+     "study_type": "Retrospective multicenter cohort",
+     "topic": "ED Operations",
+     "doi": "10.1016/j.ajem.2026.11.037",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43125918/"
+    },
+    {
+     "pmid": "43130599",
+     "title": "Retatrutide toxicity from online purchases prior to approval for human use: a case series",
+     "journal": "Clin Toxicol (Phila)",
+     "journal_full": "Clinical toxicology (Philadelphia, Pa.)",
+     "study_type": "Case series",
+     "topic": "Toxicology",
+     "doi": "10.1080/15563650.2026.2766523",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43130599/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-03",
    "reviewed": 21,
    "articles": [
@@ -709,5 +755,5 @@
    ]
   }
  ],
- "updated": "2026-12-03T03:46+00:00"
+ "updated": "2026-12-04T03:45+00:00"
 }
