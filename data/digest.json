@@ -1,6 +1,52 @@
 {
  "days": [
   {
+   "date": "2026-12-05",
+   "reviewed": 11,
+   "articles": [
+    {
+     "pmid": "43131868",
+     "title": "Preperitoneal pelvic packing versus angioembolization for haemodynamically unstable pelvic fractures: a systematic review and meta-analysis",
+     "journal": "Injury",
+     "journal_full": "Injury",
+     "study_type": "Meta-analysis",
+     "topic": "Trauma",
+     "doi": "10.1016/j.injury.2026.113925",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43131868/"
+    },
+    {
+     "pmid": "43131736",
+     "title": "Identifying vital sign thresholds in pediatric emergency triage: derivation and evaluation in a large multicenter registry",
+     "journal": "Am J Emerg Med",
+     "journal_full": "The American journal of emergency medicine",
+     "study_type": "Original research",
+     "topic": "Pediatrics",
+     "doi": "10.1016/j.ajem.2026.11.039",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43131736/"
+    },
+    {
+     "pmid": "43133389",
+     "title": "Dynamic EtCO₂/PETCO₂ changes for predicting fluid responsiveness during preload challenge in mechanically ventilated adults: a systematic review and meta-analysis",
+     "journal": "Crit Care",
+     "journal_full": "Critical care (London, England)",
+     "study_type": "Meta-analysis",
+     "topic": "Resuscitation",
+     "doi": "10.1186/s13054-026-06320-2",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43133389/"
+    },
+    {
+     "pmid": "43133784",
+     "title": "Clinician and Parent Agreement With Pediatric Respiratory Assessment Measure Severity Classification in Children Receiving Bronchodilators in the Emergency Department",
+     "journal": "Acad Emerg Med",
+     "journal_full": "Academic emergency medicine : official journal of the Society for Academic Emergency Medicine",
+     "study_type": "Original research",
+     "topic": "Pediatrics",
+     "doi": "10.1111/acem.70445",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43133784/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-04",
    "reviewed": 11,
    "articles": [
@@ -755,5 +801,5 @@
    ]
   }
  ],
- "updated": "2026-12-04T03:45+00:00"
+ "updated": "2026-12-05T03:45+00:00"
 }
