@@ -1,6 +1,32 @@
 {
  "days": [
   {
+   "date": "2026-12-06",
+   "reviewed": 6,
+   "articles": [
+    {
+     "pmid": "43139155",
+     "title": "Duration of Resuscitation and Outcomes in In-Hospital Cardiac Arrest in the United States",
+     "journal": "Resuscitation",
+     "journal_full": "Resuscitation",
+     "study_type": "Multicenter registry cohort",
+     "topic": "Resuscitation",
+     "doi": "10.1016/j.resuscitation.2026.111410",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43139155/"
+    },
+    {
+     "pmid": "43138694",
+     "title": "Factors associated with discharge and return visits of emergency department patients with a sepsis best practice alert",
+     "journal": "Am J Emerg Med",
+     "journal_full": "The American journal of emergency medicine",
+     "study_type": "Retrospective multicenter cohort",
+     "topic": "Sepsis & Infection",
+     "doi": "10.1016/j.ajem.2026.11.024",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43138694/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-05",
    "reviewed": 11,
    "articles": [
@@ -801,5 +827,5 @@
    ]
   }
  ],
- "updated": "2026-12-05T03:45+00:00"
+ "updated": "2026-12-06T03:45+00:00"
 }
