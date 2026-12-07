@@ -1,6 +1,42 @@
 {
  "days": [
   {
+   "date": "2026-12-07",
+   "reviewed": 19,
+   "articles": [
+    {
+     "pmid": "43141647",
+     "title": "Palliative Extubation and De-Escalation of Life-Sustaining Treatments in the Emergency Department",
+     "journal": "J Am Coll Emerg Physicians Open",
+     "journal_full": "Journal of the American College of Emergency Physicians open",
+     "study_type": "Expert consensus / narrative review",
+     "topic": "Other",
+     "doi": "10.1016/j.acepjo.2026.100536",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43141647/"
+    },
+    {
+     "pmid": "43141635",
+     "title": "Differences between mainstream and sidestream capnography during resuscitation",
+     "journal": "Resusc Plus",
+     "journal_full": "Resuscitation plus",
+     "study_type": "Retrospective device-comparison study",
+     "topic": "Resuscitation",
+     "doi": "10.1016/j.resplu.2026.101554",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43141635/"
+    },
+    {
+     "pmid": "43142401",
+     "title": "Optimizing follow-up strategies for emergency department-initiated opioid agonist therapy: insights from a randomized controlled trial in Vancouver, British Columbia",
+     "journal": "CJEM",
+     "journal_full": "CJEM",
+     "study_type": "Secondary analysis of multicenter RCT",
+     "topic": "Toxicology",
+     "doi": "10.1007/s43678-026-01300-5",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43142401/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-06",
    "reviewed": 6,
    "articles": [
@@ -827,5 +863,5 @@
    ]
   }
  ],
- "updated": "2026-12-06T03:45+00:00"
+ "updated": "2026-12-07T03:46+00:00"
 }
