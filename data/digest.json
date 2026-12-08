@@ -1,6 +1,32 @@
 {
  "days": [
   {
+   "date": "2026-12-08",
+   "reviewed": 7,
+   "articles": [
+    {
+     "pmid": "43147917",
+     "title": "2026 International Liaison Committee on Resuscitation Consensus on Science With Treatment Recommendations: Summary from the Basic Life Support; Advanced Life Support; Pediatric Life Support; Neonatal Life Support; Education, Implementation, and Teams; and First Aid Task Forces",
+     "journal": "Circulation",
+     "journal_full": "Circulation",
+     "study_type": "International consensus / treatment recommendations (ILCOR)",
+     "topic": "Resuscitation",
+     "doi": "10.1161/CIR.0000000000001473",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43147917/"
+    },
+    {
+     "pmid": "43144707",
+     "title": "Validation of the Royal Perth Hospital Blood Culture Criteria in the Emergency Department",
+     "journal": "Emerg Med Australas",
+     "journal_full": "Emergency medicine Australasia : EMA",
+     "study_type": "Diagnostic validation study (single-center, case-control)",
+     "topic": "Sepsis & Infection",
+     "doi": "10.1111/1742-6723.70410",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43144707/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-07",
    "reviewed": 19,
    "articles": [
@@ -863,5 +889,5 @@
    ]
   }
  ],
- "updated": "2026-12-07T03:46+00:00"
+ "updated": "2026-12-08T03:46+00:00"
 }
