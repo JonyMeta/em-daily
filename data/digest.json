@@ -1,6 +1,52 @@
 {
  "days": [
   {
+   "date": "2026-12-09",
+   "reviewed": 12,
+   "articles": [
+    {
+     "pmid": "43150233",
+     "title": "Development and validation of a model to predict post-intubation hypotension in the emergency department: a retrospective study",
+     "journal": "BMC Emerg Med",
+     "journal_full": "BMC emergency medicine",
+     "study_type": "Diagnostic study",
+     "topic": "Airway & Respiratory",
+     "doi": "10.1186/s12873-026-01779-2",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43150233/"
+    },
+    {
+     "pmid": "43150023",
+     "title": "Validation of the Opioid Risk Tool for predicting opioid use disorder in an emergency department population",
+     "journal": "BMC Emerg Med",
+     "journal_full": "BMC emergency medicine",
+     "study_type": "Diagnostic study",
+     "topic": "Analgesia & Sedation",
+     "doi": "10.1186/s12873-026-01769-4",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43150023/"
+    },
+    {
+     "pmid": "43152682",
+     "title": "Prehospital identification of neurologic emergencies in patients \"found down\"",
+     "journal": "Prehosp Emerg Care",
+     "journal_full": "Prehospital emergency care",
+     "study_type": "Original research",
+     "topic": "Neurology",
+     "doi": "10.1080/10903127.2026.2771928",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43152682/"
+    },
+    {
+     "pmid": "43153570",
+     "title": "Early warning scores in the prehospital setting to predict pediatric patient admission to hospital, ICU or mortality: A systematic review",
+     "journal": "Prehosp Emerg Care",
+     "journal_full": "Prehospital emergency care",
+     "study_type": "Systematic review",
+     "topic": "Pediatrics",
+     "doi": "10.1080/10903127.2026.2775520",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43153570/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-08",
    "reviewed": 7,
    "articles": [
@@ -889,5 +935,5 @@
    ]
   }
  ],
- "updated": "2026-12-08T03:46+00:00"
+ "updated": "2026-12-09T03:45+00:00"
 }
