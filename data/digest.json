@@ -1,6 +1,62 @@
 {
  "days": [
   {
+   "date": "2026-12-10",
+   "reviewed": 22,
+   "articles": [
+    {
+     "pmid": "43159597",
+     "title": "Early, empiric 4-factor prothrombin complex concentrate in trauma patients predicted to require a large-volume blood transfusion",
+     "journal": "J Trauma Acute Care Surg",
+     "journal_full": "The journal of trauma and acute care surgery",
+     "study_type": "RCT",
+     "topic": "Trauma",
+     "doi": "10.1097/TA.0000000000005259",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43159597/"
+    },
+    {
+     "pmid": "43158682",
+     "title": "Umbilical Cord Milking vs Early Cord Clamping in Nonvigorous Late Preterm and Term Infants: The CORDMILK Randomized Clinical Trial",
+     "journal": "JAMA",
+     "journal_full": "JAMA",
+     "study_type": "RCT (cluster crossover)",
+     "topic": "Obstetrics",
+     "doi": "10.1001/jama.2026.24529",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43158682/"
+    },
+    {
+     "pmid": "43158614",
+     "title": "Concentration-response relationships in analytically confirmed gamma-hydroxybutyrate poisoning: a multicentre emergency department cohort",
+     "journal": "Clin Toxicol (Phila)",
+     "journal_full": "Clinical toxicology (Philadelphia, Pa.)",
+     "study_type": "Cohort study (multicentre)",
+     "topic": "Toxicology",
+     "doi": "10.1080/15563650.2026.2767214",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43158614/"
+    },
+    {
+     "pmid": "43156209",
+     "title": "Physical Restraint, Parenteral Sedation and Clinical Outcomes in Acute Behavioural Disturbance Associated With Illicit Drug Toxicity: A Multicentre Emergency Department Cohort Study",
+     "journal": "Emerg Med Australas",
+     "journal_full": "Emergency medicine Australasia : EMA",
+     "study_type": "Cohort study (multicentre)",
+     "topic": "Psychiatry",
+     "doi": "10.1111/1742-6723.70413",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43156209/"
+    },
+    {
+     "pmid": "43158718",
+     "title": "Accuracy of noninvasive systolic blood pressure measurements: implications for damage-control resuscitation",
+     "journal": "J Trauma Acute Care Surg",
+     "journal_full": "The journal of trauma and acute care surgery",
+     "study_type": "Narrative review",
+     "topic": "Trauma",
+     "doi": "10.1097/TA.0000000000005280",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43158718/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-09",
    "reviewed": 12,
    "articles": [
@@ -935,5 +991,5 @@
    ]
   }
  ],
- "updated": "2026-12-09T03:45+00:00"
+ "updated": "2026-12-10T03:46+00:00"
 }
