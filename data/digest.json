@@ -1,6 +1,52 @@
 {
  "days": [
   {
+   "date": "2026-12-11",
+   "reviewed": 21,
+   "articles": [
+    {
+     "pmid": "43163856",
+     "title": "Feasibility and operational performance of out-of-hospital ECPR delivered by a two-physician team: an 18-month observational cohort study",
+     "journal": "Resusc Plus",
+     "journal_full": "Resuscitation plus",
+     "study_type": "Retrospective cohort",
+     "topic": "Resuscitation",
+     "doi": "10.1016/j.resplu.2026.101567",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43163856/"
+    },
+    {
+     "pmid": "43165256",
+     "title": "Expanding trauma activation criteria does not improve pediatric triage performance: A multicenter study",
+     "journal": "J Trauma Acute Care Surg",
+     "journal_full": "The journal of trauma and acute care surgery",
+     "study_type": "Multicenter retrospective study",
+     "topic": "Trauma",
+     "doi": "10.1097/TA.0000000000005204",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43165256/"
+    },
+    {
+     "pmid": "43160108",
+     "title": "A Systematic Review of the Toxic Effects of Cannabis Dabbing",
+     "journal": "J Emerg Med",
+     "journal_full": "The Journal of emergency medicine",
+     "study_type": "Systematic review (case reports)",
+     "topic": "Toxicology",
+     "doi": "10.1016/j.jemermed.2026.10.010",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43160108/"
+    },
+    {
+     "pmid": "43164423",
+     "title": "Influence of Demographics on Child Abuse Consultations and Evaluations Among Children Seen in an Emergency Department With Fractures",
+     "journal": "Pediatr Emerg Care",
+     "journal_full": "Pediatric emergency care",
+     "study_type": "Retrospective cohort",
+     "topic": "Pediatrics",
+     "doi": "10.1097/PEC.0000000000003759",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43164423/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-10",
    "reviewed": 22,
    "articles": [
@@ -991,5 +1037,5 @@
    ]
   }
  ],
- "updated": "2026-12-10T03:46+00:00"
+ "updated": "2026-12-11T03:45+00:00"
 }
