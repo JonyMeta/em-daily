@@ -1,6 +1,62 @@
 {
  "days": [
   {
+   "date": "2026-12-12",
+   "reviewed": 27,
+   "articles": [
+    {
+     "pmid": "43167986",
+     "title": "Hemodynamic Effects of Ketamine vs Etomidate During Tracheal Intubation of Critically Ill Adults",
+     "journal": "Am J Respir Crit Care Med",
+     "journal_full": "American journal of respiratory and critical care medicine",
+     "study_type": "RCT (secondary analysis)",
+     "topic": "Airway & Respiratory",
+     "doi": "10.1093/ajrccm/aamag666",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43167986/"
+    },
+    {
+     "pmid": "43167790",
+     "title": "Blood biomarkers for computed tomography decision-making in adults with mild traumatic brain injury: a systematic review and meta-analysis of diagnostic accuracy studies",
+     "journal": "Scand J Trauma Resusc Emerg Med",
+     "journal_full": "Scandinavian journal of trauma, resuscitation and emergency medicine",
+     "study_type": "Meta-analysis",
+     "topic": "Trauma",
+     "doi": "10.1186/s13049-026-01734-x",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43167790/"
+    },
+    {
+     "pmid": "43170458",
+     "title": "Nebulized Fentanyl for Acute Musculoskeletal Pain in Older Emergency Department Patients: A Randomized, Triple-Blind, Three-Dose Comparison Trial",
+     "journal": "Acad Emerg Med",
+     "journal_full": "Academic emergency medicine : official journal of the Society for Academic Emergency Medicine",
+     "study_type": "RCT",
+     "topic": "Analgesia & Sedation",
+     "doi": "10.1111/acem.70453",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43170458/"
+    },
+    {
+     "pmid": "43168255",
+     "title": "Atrial fibrillation in the emergency room: validation of the AFTER risk prediction tool",
+     "journal": "Eur Heart J",
+     "journal_full": "European heart journal",
+     "study_type": "Prospective multicenter validation",
+     "topic": "Cardiology",
+     "doi": "10.1093/eurheartj/ehag763",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43168255/"
+    },
+    {
+     "pmid": "43167580",
+     "title": "Comparative prognostic performance of HEART, HET, SVEAT, SCARE, EDACS, and INTERCHEST scores for predicting 30-day MACE in emergency department patients with chest pain without STEMI at initial assessment: a prospective multicenter study",
+     "journal": "BMC Emerg Med",
+     "journal_full": "BMC emergency medicine",
+     "study_type": "Prospective multicenter cohort",
+     "topic": "Cardiology",
+     "doi": "10.1186/s12873-026-01880-6",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43167580/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-11",
    "reviewed": 21,
    "articles": [
@@ -1037,5 +1093,5 @@
    ]
   }
  ],
- "updated": "2026-12-11T03:45+00:00"
+ "updated": "2026-12-12T03:47+00:00"
 }
