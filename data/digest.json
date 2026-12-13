@@ -1,6 +1,42 @@
 {
  "days": [
   {
+   "date": "2026-12-13",
+   "reviewed": 13,
+   "articles": [
+    {
+     "pmid": "43171848",
+     "title": "Short-term immobilization combined with early rehabilitation versus immobilization alone for acute grade I-II ankle sprains: An open-label randomized clinical trial",
+     "journal": "Injury",
+     "journal_full": "Injury",
+     "study_type": "RCT (open-label)",
+     "topic": "Trauma",
+     "doi": "10.1016/j.injury.2026.113982",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43171848/"
+    },
+    {
+     "pmid": "43171875",
+     "title": "Midazolam for post-intubation sedation in the emergency department: A single-center retrospective cohort study",
+     "journal": "Am J Emerg Med",
+     "journal_full": "The American journal of emergency medicine",
+     "study_type": "Cohort study (retrospective, single-center)",
+     "topic": "Analgesia & Sedation",
+     "doi": "10.1016/j.ajem.2026.12.003",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43171875/"
+    },
+    {
+     "pmid": "43177769",
+     "title": "Operational Performance of Emergency Department-Initiated Hospice and Palliative Care Consultations: Timing, Completion, and Associated Factors",
+     "journal": "Acad Emerg Med",
+     "journal_full": "Academic emergency medicine : official journal of the Society for Academic Emergency Medicine",
+     "study_type": "Cohort study (retrospective, multicenter)",
+     "topic": "ED Operations",
+     "doi": "10.1111/acem.70447",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43177769/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-12",
    "reviewed": 27,
    "articles": [
@@ -1093,5 +1129,5 @@
    ]
   }
  ],
- "updated": "2026-12-12T03:47+00:00"
+ "updated": "2026-12-13T03:47+00:00"
 }
