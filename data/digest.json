@@ -1,6 +1,62 @@
 {
  "days": [
   {
+   "date": "2026-12-14",
+   "reviewed": 13,
+   "articles": [
+    {
+     "pmid": "43179743",
+     "title": "The South African Flag Sign in suspected acute coronary syndromes: A scoping review and patient-level descriptive synthesis",
+     "journal": "Am J Emerg Med",
+     "journal_full": "The American journal of emergency medicine",
+     "study_type": "Scoping review (case reports)",
+     "topic": "Cardiology",
+     "doi": "10.1016/j.ajem.2026.12.013",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43179743/"
+    },
+    {
+     "pmid": "43179667",
+     "title": "Incidence and predictors of concussion following acute traumatic shoulder dislocation: A national claims-based cohort study of 736,379 patients",
+     "journal": "Injury",
+     "journal_full": "Injury",
+     "study_type": "Cohort study (claims database)",
+     "topic": "Trauma",
+     "doi": "10.1016/j.injury.2026.113961",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43179667/"
+    },
+    {
+     "pmid": "43180338",
+     "title": "Anatomical severity and clinical risk in sternal fractures: The role of manubrial involvement and displacement",
+     "journal": "Injury",
+     "journal_full": "Injury",
+     "study_type": "Cohort study (single-center)",
+     "topic": "Trauma",
+     "doi": "10.1016/j.injury.2026.113981",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43180338/"
+    },
+    {
+     "pmid": "43179744",
+     "title": "Initial heart-rate in sepsis-alert patients is not significantly different in those with vs. without atrial fibrillation: a retrospective multi-hospital cohort study",
+     "journal": "Am J Emerg Med",
+     "journal_full": "The American journal of emergency medicine",
+     "study_type": "Cohort study (multi-hospital)",
+     "topic": "Sepsis & Infection",
+     "doi": "10.1016/j.ajem.2026.12.009",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43179744/"
+    },
+    {
+     "pmid": "43179796",
+     "title": "Pharyngeal Pulse Oximetry Using the Oropharyngeal Airway: A Technique for Oxygen Saturation Monitoring in Low-Perfusion States",
+     "journal": "J Emerg Med",
+     "journal_full": "The Journal of emergency medicine",
+     "study_type": "Technique report",
+     "topic": "Resuscitation",
+     "doi": "10.1016/j.jemermed.2026.10.011",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43179796/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-13",
    "reviewed": 13,
    "articles": [
@@ -1129,5 +1185,5 @@
    ]
   }
  ],
- "updated": "2026-12-13T03:47+00:00"
+ "updated": "2026-12-14T03:47+00:00"
 }
