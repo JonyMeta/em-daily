@@ -1,6 +1,52 @@
 {
  "days": [
   {
+   "date": "2026-12-15",
+   "reviewed": 16,
+   "articles": [
+    {
+     "pmid": "43185201",
+     "title": "Acute Treatment of Hyperkalemia in the Emergency Department: A Randomized Clinical Trial",
+     "journal": "JAMA Intern Med",
+     "journal_full": "JAMA internal medicine",
+     "study_type": "RCT",
+     "topic": "Resuscitation",
+     "doi": "10.1001/jamainternmed.2026.6614",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43185201/"
+    },
+    {
+     "pmid": "43181376",
+     "title": "Invasive Bacterial and Urinary Tract Infections in 42- to 90-Day-Old Infants Following Immunization",
+     "journal": "Pediatrics",
+     "journal_full": "Pediatrics",
+     "study_type": "Multicenter cohort (retrospective)",
+     "topic": "Pediatrics",
+     "doi": "10.1542/peds.2026-077784",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43181376/"
+    },
+    {
+     "pmid": "43185228",
+     "title": "Pregnant Adults With Acute Pulmonary Embolism Selected for Early Discharge",
+     "journal": "JAMA Netw Open",
+     "journal_full": "JAMA network open",
+     "study_type": "Multicenter cohort (retrospective)",
+     "topic": "Obstetrics",
+     "doi": "10.1001/jamanetworkopen.2026.48998",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43185228/"
+    },
+    {
+     "pmid": "43181225",
+     "title": "Elevated Shock Index Pediatric-Adjusted and Blood Product Transfusion for Pediatric Trauma Patients: A Retrospective Multicenter Study",
+     "journal": "J Emerg Med",
+     "journal_full": "The Journal of emergency medicine",
+     "study_type": "Multicenter cohort (retrospective)",
+     "topic": "Trauma",
+     "doi": "10.1016/j.jemermed.2026.10.008",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43181225/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-14",
    "reviewed": 13,
    "articles": [
@@ -1185,5 +1231,5 @@
    ]
   }
  ],
- "updated": "2026-12-14T03:47+00:00"
+ "updated": "2026-12-15T03:47+00:00"
 }
