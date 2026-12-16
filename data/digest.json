@@ -1,6 +1,52 @@
 {
  "days": [
   {
+   "date": "2026-12-16",
+   "reviewed": 22,
+   "articles": [
+    {
+     "pmid": "43186684",
+     "title": "Reduced-dose intravenous thrombolysis for acute intermediate-risk pulmonary embolism (PEITHO-3): an international, randomised, double-blind, placebo-controlled trial",
+     "journal": "Lancet",
+     "journal_full": "Lancet (London, England)",
+     "study_type": "RCT",
+     "topic": "Cardiology",
+     "doi": "10.1016/S0140-6736(26)02412-8",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43186684/"
+    },
+    {
+     "pmid": "43186522",
+     "title": "Is a mandatory cranial computed tomography in elderly patients on anticoagulation without any neurological symptoms after a low-energy trauma necessary?",
+     "journal": "Injury",
+     "journal_full": "Injury",
+     "study_type": "Cohort study (retrospective)",
+     "topic": "Geriatrics",
+     "doi": "10.1016/j.injury.2026.113965",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43186522/"
+    },
+    {
+     "pmid": "43191095",
+     "title": "A sixteen-year retrospective review of enquiries to the National Poisons Information Service involving high-dose insulin euglycaemic therapy",
+     "journal": "Clin Toxicol (Phila)",
+     "journal_full": "Clinical toxicology (Philadelphia, Pa.)",
+     "study_type": "Poison-center case series (retrospective)",
+     "topic": "Toxicology",
+     "doi": "10.1080/15563650.2026.2767200",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43191095/"
+    },
+    {
+     "pmid": "43188256",
+     "title": "Validation, clinical utility, and strategic implementation of the Pediatric Polytrauma CT-Indication (PePCI) score: a multicenter analysis of the TraumaRegister DGU®",
+     "journal": "Scand J Trauma Resusc Emerg Med",
+     "journal_full": "Scandinavian journal of trauma, resuscitation and emergency medicine",
+     "study_type": "Multicenter validation study (retrospective)",
+     "topic": "Pediatrics",
+     "doi": "10.1186/s13049-026-01729-8",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43188256/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-15",
    "reviewed": 16,
    "articles": [
@@ -1231,5 +1277,5 @@
    ]
   }
  ],
- "updated": "2026-12-15T03:47+00:00"
+ "updated": "2026-12-16T03:47+00:00"
 }
