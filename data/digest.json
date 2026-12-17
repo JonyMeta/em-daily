@@ -1,6 +1,62 @@
 {
  "days": [
   {
+   "date": "2026-12-17",
+   "reviewed": 23,
+   "articles": [
+    {
+     "pmid": "43193926",
+     "title": "Acute pharmacologic treatment versus observation for severe asymptomatic hypertension in emergency and acute care settings: a systematic review of short-term outcomes",
+     "journal": "BMC Emerg Med",
+     "journal_full": "BMC emergency medicine",
+     "study_type": "Systematic review",
+     "topic": "Cardiology",
+     "doi": "10.1186/s12873-026-01786-3",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43193926/"
+    },
+    {
+     "pmid": "43193256",
+     "title": "Predictive performance of the STUMBL score clinical prediction model: a systematic review and individual participant data meta-analysis",
+     "journal": "Br J Anaesth",
+     "journal_full": "British journal of anaesthesia",
+     "study_type": "Meta-analysis",
+     "topic": "Trauma",
+     "doi": "10.1016/j.bja.2026.11.012",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43193256/"
+    },
+    {
+     "pmid": "43193899",
+     "title": "Intranasal lidocaine spray during nasogastric tube placement: a randomized, double-blind, placebo-controlled trial",
+     "journal": "BMC Emerg Med",
+     "journal_full": "BMC emergency medicine",
+     "study_type": "RCT",
+     "topic": "Analgesia & Sedation",
+     "doi": "10.1186/s12873-026-01795-2",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43193899/"
+    },
+    {
+     "pmid": "43198010",
+     "title": "Thrombotic Events, Hematoma Expansion, and Functional Outcome: A Secondary Analysis of the TICH-2 Randomized Controlled Trial",
+     "journal": "Neurology",
+     "journal_full": "Neurology",
+     "study_type": "RCT (secondary analysis)",
+     "topic": "Neurology",
+     "doi": "10.1212/WNL.0000000000218901",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43198010/"
+    },
+    {
+     "pmid": "43196724",
+     "title": "Rivastigmine for antimuscarinic toxicity: patterns of use and outcomes from the ToxIC Core Registry",
+     "journal": "Clin Toxicol (Phila)",
+     "journal_full": "Clinical toxicology (Philadelphia, Pa.)",
+     "study_type": "Registry cohort",
+     "topic": "Toxicology",
+     "doi": "10.1080/15563650.2026.2775619",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43196724/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-16",
    "reviewed": 22,
    "articles": [
@@ -1277,5 +1333,5 @@
    ]
   }
  ],
- "updated": "2026-12-16T03:47+00:00"
+ "updated": "2026-12-17T03:47+00:00"
 }
