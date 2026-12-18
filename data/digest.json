@@ -1,6 +1,52 @@
 {
  "days": [
   {
+   "date": "2026-12-18",
+   "reviewed": 19,
+   "articles": [
+    {
+     "pmid": "43202381",
+     "title": "2026 Guideline for the Management of Spontaneous Intracerebral Hemorrhage: A Guideline From the American Heart Association/American Stroke Association",
+     "journal": "Stroke",
+     "journal_full": "Stroke",
+     "study_type": "Guideline",
+     "topic": "Neurology",
+     "doi": "10.1161/STR.0000000000000541",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43202381/"
+    },
+    {
+     "pmid": "43199300",
+     "title": "The association between out-of-hospital drug-assisted airway management approach and peri-intubation hypoxemia or hypotension",
+     "journal": "Am J Emerg Med",
+     "journal_full": "The American journal of emergency medicine",
+     "study_type": "Original research",
+     "topic": "Prehospital & EMS",
+     "doi": "10.1016/j.ajem.2026.11.041",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43199300/"
+    },
+    {
+     "pmid": "43199150",
+     "title": "Incidence, demographics, length of stay and mortality of patients experiencing escalation area and corridor care in UK emergency departments: a prospective observational study",
+     "journal": "Emerg Med J",
+     "journal_full": "Emergency medicine journal : EMJ",
+     "study_type": "Prospective multicenter cohort",
+     "topic": "ED Operations",
+     "doi": "10.1136/emermed-2026-215941",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43199150/"
+    },
+    {
+     "pmid": "43198412",
+     "title": "Minor injury turning into major morbidity and mortality in cirrhotic patients. A national level analysis",
+     "journal": "Injury",
+     "journal_full": "Injury",
+     "study_type": "Registry cohort (propensity-matched)",
+     "topic": "Trauma",
+     "doi": "10.1016/j.injury.2026.113953",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43198412/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-17",
    "reviewed": 23,
    "articles": [
@@ -1333,5 +1379,5 @@
    ]
   }
  ],
- "updated": "2026-12-17T03:47+00:00"
+ "updated": "2026-12-18T03:47+00:00"
 }
