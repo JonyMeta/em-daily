@@ -1,6 +1,52 @@
 {
  "days": [
   {
+   "date": "2026-12-19",
+   "reviewed": 19,
+   "articles": [
+    {
+     "pmid": "43210660",
+     "title": "American Association for the Surgery of Trauma/American College of Surgeons Committee on Trauma: Clinical protocol for adult blunt cerebrovascular injury",
+     "journal": "J Trauma Acute Care Surg",
+     "journal_full": "The journal of trauma and acute care surgery",
+     "study_type": "Guideline / clinical protocol",
+     "topic": "Trauma",
+     "doi": "10.1097/TA.0000000000005285",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43210660/"
+    },
+    {
+     "pmid": "43205052",
+     "title": "Clinical Outcomes From Injectable Nalmefene in the Emergency Department: An Observational Study in Patients Treated for Opioid Overdose",
+     "journal": "J Emerg Med",
+     "journal_full": "The Journal of emergency medicine",
+     "study_type": "Retrospective cohort (2 EDs)",
+     "topic": "Toxicology",
+     "doi": "10.1016/j.jemermed.2026.10.003",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43205052/"
+    },
+    {
+     "pmid": "43205105",
+     "title": "Immediate endoscopy and outcomes in high-risk nonvariceal upper gastrointestinal bleeding presenting to the emergency department",
+     "journal": "Am J Emerg Med",
+     "journal_full": "The American journal of emergency medicine",
+     "study_type": "Retrospective cohort (single center)",
+     "topic": "Other",
+     "doi": "10.1016/j.ajem.2026.12.012",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43205105/"
+    },
+    {
+     "pmid": "43210542",
+     "title": "Emergency Department Boarding and Inpatient Outcomes Across Boarding Time Intervals",
+     "journal": "JAMA Netw Open",
+     "journal_full": "JAMA network open",
+     "study_type": "Retrospective cohort",
+     "topic": "ED Operations",
+     "doi": "10.1001/jamanetworkopen.2026.49823",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43210542/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-18",
    "reviewed": 19,
    "articles": [
@@ -1379,5 +1425,5 @@
    ]
   }
  ],
- "updated": "2026-12-18T03:47+00:00"
+ "updated": "2026-12-19T03:47+00:00"
 }
