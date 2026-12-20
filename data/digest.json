@@ -1,6 +1,42 @@
 {
  "days": [
   {
+   "date": "2026-12-20",
+   "reviewed": 8,
+   "articles": [
+    {
+     "pmid": "43211419",
+     "title": "Efficacy and safety of ultrasound-guided regional anesthesia in a multi-year registry of a pediatric emergency department",
+     "journal": "Am J Emerg Med",
+     "journal_full": "The American journal of emergency medicine",
+     "study_type": "Retrospective registry (single center)",
+     "topic": "Analgesia & Sedation",
+     "doi": "10.1016/j.ajem.2026.11.043",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43211419/"
+    },
+    {
+     "pmid": "43213263",
+     "title": "A Multimodal Observation Unit Intervention for Severely Uncontrolled Type 2 Diabetes in the Emergency Department: An Interrupted Time Series Trial",
+     "journal": "Acad Emerg Med",
+     "journal_full": "Academic emergency medicine : official journal of the Society for Academic Emergency Medicine",
+     "study_type": "Interrupted time series (pre/post)",
+     "topic": "ED Operations",
+     "doi": "10.1111/acem.70462",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43213263/"
+    },
+    {
+     "pmid": "43211421",
+     "title": "The prevalence of serious diagnoses in adult emergency department patients with abdominal pain in a national group",
+     "journal": "Am J Emerg Med",
+     "journal_full": "The American journal of emergency medicine",
+     "study_type": "Multicenter cross-sectional",
+     "topic": "Diagnostics",
+     "doi": "10.1016/j.ajem.2026.12.023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43211421/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-19",
    "reviewed": 19,
    "articles": [
@@ -1425,5 +1461,5 @@
    ]
   }
  ],
- "updated": "2026-12-19T03:47+00:00"
+ "updated": "2026-12-20T03:47+00:00"
 }
