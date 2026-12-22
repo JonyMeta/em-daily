@@ -1,6 +1,52 @@
 {
  "days": [
   {
+   "date": "2026-12-22",
+   "reviewed": 8,
+   "articles": [
+    {
+     "pmid": "43222190",
+     "title": "Reversal of Pediatric Septic Shock Using Vitamin C and Hydrocortisone: A Randomized Clinical Trial",
+     "journal": "JAMA Pediatr",
+     "journal_full": "JAMA pediatrics",
+     "study_type": "RCT",
+     "topic": "Sepsis & Infection",
+     "doi": "10.1001/jamapediatrics.2026.5724",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43222190/"
+    },
+    {
+     "pmid": "43217901",
+     "title": "Diagnostic Accuracy of Non-Contrast Computed Tomography and D-Dimer in Cerebral Venous Sinus Thrombosis: A Systematic Review and Meta-Analysis",
+     "journal": "J Emerg Med",
+     "journal_full": "The Journal of emergency medicine",
+     "study_type": "Meta-analysis",
+     "topic": "Neurology",
+     "doi": "10.1016/j.jemermed.2026.09.019",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43217901/"
+    },
+    {
+     "pmid": "43218927",
+     "title": "Diagnostic Accuracy of Emergency Physician-Performed Point-of-Care Ultrasound Versus Radiography for Pediatric Forearm Fractures",
+     "journal": "Pediatr Emerg Care",
+     "journal_full": "Pediatric emergency care",
+     "study_type": "Diagnostic study",
+     "topic": "Ultrasound",
+     "doi": "10.1097/PEC.0000000000003773",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43218927/"
+    },
+    {
+     "pmid": "43219704",
+     "title": "Impact of a Clinical Guideline on the Misdiagnosis and Overtreatment of Asymptomatic Bacteriuria in Pregnant Emergency Department Patients: A Retrospective Observational Study",
+     "journal": "J Am Coll Emerg Physicians Open",
+     "journal_full": "Journal of the American College of Emergency Physicians open",
+     "study_type": "Retrospective pre/post cohort",
+     "topic": "Obstetrics",
+     "doi": "10.1016/j.acepjo.2026.100550",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43219704/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-20",
    "reviewed": 8,
    "articles": [
@@ -1461,5 +1507,5 @@
    ]
   }
  ],
- "updated": "2026-12-20T03:47+00:00"
+ "updated": "2026-12-22T03:47+00:00"
 }
