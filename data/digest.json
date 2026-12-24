@@ -1,6 +1,52 @@
 {
  "days": [
   {
+   "date": "2026-12-24",
+   "reviewed": 11,
+   "articles": [
+    {
+     "pmid": "43228260",
+     "title": "Catheter-Directed Thrombolysis for Acute Intermediate-Risk Pulmonary Embolism: An Evidence-Stratified Meta-analysis",
+     "journal": "Chest",
+     "journal_full": "Chest",
+     "study_type": "Systematic review & meta-analysis",
+     "topic": "Cardiology",
+     "doi": "10.1016/j.chest.2026.12.016",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43228260/"
+    },
+    {
+     "pmid": "43233390",
+     "title": "Epinephrine Versus Advanced Airway Management as the First Post-Defibrillation Intervention in Shockable Out-of-Hospital Cardiac Arrest",
+     "journal": "Prehosp Emerg Care",
+     "journal_full": "Prehospital emergency care",
+     "study_type": "Nationwide registry cohort (propensity-matched)",
+     "topic": "Resuscitation",
+     "doi": "10.1080/10903127.2026.2783808",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43233390/"
+    },
+    {
+     "pmid": "43229271",
+     "title": "Comparison of cefepime versus piperacillin-tazobactam or meropenem for risk for delirium and neurotoxicity among patients hospitalized for acute infection: two target trial emulation studies",
+     "journal": "Crit Care",
+     "journal_full": "Critical care (London, England)",
+     "study_type": "Target trial emulation (multicenter cohort)",
+     "topic": "Sepsis & Infection",
+     "doi": "10.1186/s13054-026-06438-3",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43229271/"
+    },
+    {
+     "pmid": "43229248",
+     "title": "Sex-based differences in prehospital analgesia among children and adolescents: a nationwide retrospective cohort study of physician-staffed HEMS missions",
+     "journal": "Scand J Trauma Resusc Emerg Med",
+     "journal_full": "Scandinavian journal of trauma, resuscitation and emergency medicine",
+     "study_type": "Nationwide retrospective cohort",
+     "topic": "Analgesia & Sedation",
+     "doi": "10.1186/s13049-026-01724-z",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43229248/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-23",
    "reviewed": 15,
    "articles": [
@@ -1543,5 +1589,5 @@
    ]
   }
  ],
- "updated": "2026-12-23T03:47+00:00"
+ "updated": "2026-12-24T03:47+00:00"
 }
