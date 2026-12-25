@@ -1,6 +1,62 @@
 {
  "days": [
   {
+   "date": "2026-12-25",
+   "reviewed": 18,
+   "articles": [
+    {
+     "pmid": "43238913",
+     "title": "Guidelines for the Management of Pit Viper Envenomations in the United States and Canada",
+     "journal": "Ann Emerg Med",
+     "journal_full": "Annals of emergency medicine",
+     "study_type": "Guideline",
+     "topic": "Toxicology",
+     "doi": "10.1016/j.annemergmed.2026.10.019",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43238913/"
+    },
+    {
+     "pmid": "43238908",
+     "title": "Varespladib for Copperhead Envenomation: A Subgroup Analysis of a Randomized Controlled Trial",
+     "journal": "Ann Emerg Med",
+     "journal_full": "Annals of emergency medicine",
+     "study_type": "RCT (subgroup analysis)",
+     "topic": "Toxicology",
+     "doi": "10.1016/j.annemergmed.2026.09.028",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43238908/"
+    },
+    {
+     "pmid": "43238910",
+     "title": "Interventions During Chest Compression Pauses and Interruption Duration in Cardiac Arrest: A Video Review Study",
+     "journal": "Ann Emerg Med",
+     "journal_full": "Annals of emergency medicine",
+     "study_type": "Cohort study (video review)",
+     "topic": "Resuscitation",
+     "doi": "10.1016/j.annemergmed.2026.09.027",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43238910/"
+    },
+    {
+     "pmid": "43239643",
+     "title": "Analgesia in Pediatric Trauma: A Systematic Review of Current Emergency Care",
+     "journal": "Pediatr Emerg Care",
+     "journal_full": "Pediatric emergency care",
+     "study_type": "Systematic review",
+     "topic": "Analgesia & Sedation",
+     "doi": "10.1097/PEC.0000000000003766",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43239643/"
+    },
+    {
+     "pmid": "43235442",
+     "title": "Resuscitative thoracotomy for combat traumatic cardiac arrest: a retrospective cohort study from the Role 2 and Role 3 deployed hospitals in Russia‑Ukraine war",
+     "journal": "Crit Care",
+     "journal_full": "Critical care (London, England)",
+     "study_type": "Cohort study",
+     "topic": "Trauma",
+     "doi": "10.1186/s13054-026-06375-1",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43235442/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-24",
    "reviewed": 11,
    "articles": [
@@ -1589,5 +1645,5 @@
    ]
   }
  ],
- "updated": "2026-12-24T03:47+00:00"
+ "updated": "2026-12-25T03:47+00:00"
 }
