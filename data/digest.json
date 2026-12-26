@@ -1,6 +1,42 @@
 {
  "days": [
   {
+   "date": "2026-12-26",
+   "reviewed": 6,
+   "articles": [
+    {
+     "pmid": "43240289",
+     "title": "Differences in second-attempt intubation success with laryngoscope and intubator changes in the emergency department: A multicenter cohort study",
+     "journal": "Am J Emerg Med",
+     "journal_full": "The American journal of emergency medicine",
+     "study_type": "Cohort study",
+     "topic": "Airway & Respiratory",
+     "doi": "10.1016/j.ajem.2026.12.032",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43240289/"
+    },
+    {
+     "pmid": "43240825",
+     "title": "Adjunctive Clindamycin With Ceftriaxone in Older Adults With Community-Acquired Pneumonia and Sepsis: A Nationwide Cohort Study",
+     "journal": "Chest",
+     "journal_full": "Chest",
+     "study_type": "Cohort study",
+     "topic": "Sepsis & Infection",
+     "doi": "10.1016/j.chest.2026.12.021",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43240825/"
+    },
+    {
+     "pmid": "43240290",
+     "title": "Return visits among children with measles: a multicenter retrospective cohort study",
+     "journal": "Am J Emerg Med",
+     "journal_full": "The American journal of emergency medicine",
+     "study_type": "Cohort study",
+     "topic": "Pediatrics",
+     "doi": "10.1016/j.ajem.2026.12.031",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43240290/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-25",
    "reviewed": 18,
    "articles": [
@@ -1645,5 +1681,5 @@
    ]
   }
  ],
- "updated": "2026-12-25T03:47+00:00"
+ "updated": "2026-12-26T03:47+00:00"
 }
