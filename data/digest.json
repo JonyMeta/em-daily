@@ -1,6 +1,22 @@
 {
  "days": [
   {
+   "date": "2026-12-27",
+   "reviewed": 2,
+   "articles": [
+    {
+     "pmid": "43242112",
+     "title": "A Pilot Trial of A Decision Aid to Facilitate Shared Decision-Making for CT Scan in Suspected Renal Colic",
+     "journal": "Acad Emerg Med",
+     "journal_full": "Academic emergency medicine : official journal of the Society for Academic Emergency Medicine",
+     "study_type": "RCT (pilot)",
+     "topic": "Diagnostics",
+     "doi": "10.1111/acem.70458",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43242112/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-26",
    "reviewed": 6,
    "articles": [
@@ -1681,5 +1697,5 @@
    ]
   }
  ],
- "updated": "2026-12-26T03:47+00:00"
+ "updated": "2026-12-27T03:47+00:00"
 }
