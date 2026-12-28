@@ -1,6 +1,22 @@
 {
  "days": [
   {
+   "date": "2026-12-28",
+   "reviewed": 6,
+   "articles": [
+    {
+     "pmid": "43242854",
+     "title": "Patient and System-Level Factors Associated With Inpatient Care Team Assignment and Transfer During Emergency Department Boarding",
+     "journal": "J Emerg Med",
+     "journal_full": "The Journal of emergency medicine",
+     "study_type": "Original research",
+     "topic": "ED Operations",
+     "doi": "10.1016/j.jemermed.2026.10.016",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43242854/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-27",
    "reviewed": 2,
    "articles": [
@@ -1697,5 +1713,5 @@
    ]
   }
  ],
- "updated": "2026-12-27T03:47+00:00"
+ "updated": "2026-12-28T03:47+00:00"
 }
