@@ -1,6 +1,42 @@
 {
  "days": [
   {
+   "date": "2026-12-29",
+   "reviewed": 7,
+   "articles": [
+    {
+     "pmid": "43245224",
+     "title": "Acute Pulmonary Embolism Evaluation and Treatment",
+     "journal": "JAMA",
+     "journal_full": "JAMA",
+     "study_type": "Guideline synopsis",
+     "topic": "Cardiology",
+     "doi": "10.1001/jama.2026.23660",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43245224/"
+    },
+    {
+     "pmid": "43243690",
+     "title": "Outcomes After Antipsychotic Versus Benzodiazepine Treatment for Acute Agitation in the Emergency Department",
+     "journal": "J Emerg Med",
+     "journal_full": "The Journal of emergency medicine",
+     "study_type": "Multicenter cohort",
+     "topic": "Psychiatry",
+     "doi": "10.1016/j.jemermed.2026.10.028",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43243690/"
+    },
+    {
+     "pmid": "43243689",
+     "title": "Medetomidine in the Illicit Drug Supply: Emergency Management of Intoxication and Withdrawal",
+     "journal": "J Emerg Med",
+     "journal_full": "The Journal of emergency medicine",
+     "study_type": "Narrative review",
+     "topic": "Toxicology",
+     "doi": "10.1016/j.jemermed.2026.10.020",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43243689/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-28",
    "reviewed": 6,
    "articles": [
@@ -1713,5 +1749,5 @@
    ]
   }
  ],
- "updated": "2026-12-28T03:47+00:00"
+ "updated": "2026-12-29T03:47+00:00"
 }
