@@ -1,6 +1,52 @@
 {
  "days": [
   {
+   "date": "2026-12-30",
+   "reviewed": 15,
+   "articles": [
+    {
+     "pmid": "43253169",
+     "title": "Low- vs Standard-Dose Intravenous Ketorolac for Acute Pain in Children: A Randomized Clinical Trial",
+     "journal": "JAMA Netw Open",
+     "journal_full": "JAMA network open",
+     "study_type": "RCT",
+     "topic": "Analgesia & Sedation",
+     "doi": "10.1001/jamanetworkopen.2026.50730",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43253169/"
+    },
+    {
+     "pmid": "43252786",
+     "title": "Effect of Ultrasound-Guided Hematoma Block Versus Intravenous Opioids for Pain Reduction in Patients With Clavicle Fracture: A Randomized Controlled Trial",
+     "journal": "Acad Emerg Med",
+     "journal_full": "Academic emergency medicine : official journal of the Society for Academic Emergency Medicine",
+     "study_type": "RCT",
+     "topic": "Analgesia & Sedation",
+     "doi": "10.1111/acem.70461",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43252786/"
+    },
+    {
+     "pmid": "43250574",
+     "title": "Consensus guidelines for initial trauma evaluation of suicidal pediatric near hanging events",
+     "journal": "Am J Emerg Med",
+     "journal_full": "The American journal of emergency medicine",
+     "study_type": "Systematic review & consensus guideline",
+     "topic": "Trauma",
+     "doi": "10.1016/j.ajem.2026.12.028",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43250574/"
+    },
+    {
+     "pmid": "43251625",
+     "title": "Pediatric Myocarditis: Diagnosis and Management in the Emergency Department",
+     "journal": "Pediatr Emerg Care",
+     "journal_full": "Pediatric emergency care",
+     "study_type": "Narrative review",
+     "topic": "Cardiology",
+     "doi": "10.1097/PEC.0000000000003718",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43251625/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-29",
    "reviewed": 7,
    "articles": [
@@ -1749,5 +1795,5 @@
    ]
   }
  ],
- "updated": "2026-12-29T03:47+00:00"
+ "updated": "2026-12-30T03:47+00:00"
 }
