@@ -1,6 +1,62 @@
 {
  "days": [
   {
+   "date": "2026-12-31",
+   "reviewed": 29,
+   "articles": [
+    {
+     "pmid": "43254575",
+     "title": "Balanced crystalloids versus normal saline in patients with sepsis and septic shock: a systematic review and meta-analysis of randomised trials",
+     "journal": "Emerg Med J",
+     "journal_full": "Emergency medicine journal : EMJ",
+     "study_type": "Meta-analysis",
+     "topic": "Sepsis & Infection",
+     "doi": "10.1136/emermed-2026-216409",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43254575/"
+    },
+    {
+     "pmid": "43254577",
+     "title": "ToDay: a study to assess the safety and efficiency of a simplified diagnostic approach to deep vein thrombosis",
+     "journal": "Emerg Med J",
+     "journal_full": "Emergency medicine journal : EMJ",
+     "study_type": "Prospective diagnostic management study",
+     "topic": "Diagnostics",
+     "doi": "10.1136/emermed-2026-216241",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43254577/"
+    },
+    {
+     "pmid": "43254298",
+     "title": "Prognostic significance of BNP and troponin in non-hypotensive patients with acute pulmonary embolism: A secondary analysis of the PROTECT cohort",
+     "journal": "Chest",
+     "journal_full": "Chest",
+     "study_type": "Prospective multicenter cohort (secondary analysis)",
+     "topic": "Cardiology",
+     "doi": "10.1016/j.chest.2026.12.025",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43254298/"
+    },
+    {
+     "pmid": "43254579",
+     "title": "Diagnostic accuracy of cranial point-of-care ultrasound for identifying intracranial haemorrhage in a paediatric emergency department: a systematic review and meta-analysis",
+     "journal": "Emerg Med J",
+     "journal_full": "Emergency medicine journal : EMJ",
+     "study_type": "Diagnostic accuracy meta-analysis",
+     "topic": "Ultrasound",
+     "doi": "10.1136/emermed-2026-216472",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43254579/"
+    },
+    {
+     "pmid": "43254576",
+     "title": "Does patient age influence prehospital analgesia? A multicentre cohort study",
+     "journal": "Emerg Med J",
+     "journal_full": "Emergency medicine journal : EMJ",
+     "study_type": "Multicenter cohort study",
+     "topic": "Analgesia & Sedation",
+     "doi": "10.1136/emermed-2025-215507",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43254576/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-30",
    "reviewed": 15,
    "articles": [
@@ -1795,5 +1851,5 @@
    ]
   }
  ],
- "updated": "2026-12-30T03:47+00:00"
+ "updated": "2026-12-31T03:47+00:00"
 }
