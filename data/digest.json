@@ -1,6 +1,32 @@
 {
  "days": [
   {
+   "date": "2027-01-01",
+   "reviewed": 6,
+   "articles": [
+    {
+     "pmid": "43258457",
+     "title": "Skull fracture patterns alone may be insufficient to guide screening for traumatic cerebral venous sinus thrombosis",
+     "journal": "Injury",
+     "journal_full": "Injury",
+     "study_type": "Retrospective cohort (single-center)",
+     "topic": "Trauma",
+     "doi": "10.1016/j.injury.2026.114023",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43258457/"
+    },
+    {
+     "pmid": "43258455",
+     "title": "Elevated early shock index and in-hospital mortality among critically ill adults with pelvic ring or acetabular fractures and preserved systolic blood pressure: a two-cohort study",
+     "journal": "Injury",
+     "journal_full": "Injury",
+     "study_type": "Retrospective cohort (two-database replication)",
+     "topic": "Trauma",
+     "doi": "10.1016/j.injury.2026.114067",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43258455/"
+    }
+   ]
+  },
+  {
    "date": "2026-12-31",
    "reviewed": 29,
    "articles": [
@@ -1851,5 +1877,5 @@
    ]
   }
  ],
- "updated": "2026-12-31T03:47+00:00"
+ "updated": "2027-01-01T03:47+00:00"
 }
