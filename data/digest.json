@@ -1,6 +1,62 @@
 {
  "days": [
   {
+   "date": "2027-01-02",
+   "reviewed": 18,
+   "articles": [
+    {
+     "pmid": "43263718",
+     "title": "Mortality and functional outcome 1 year after restrictive versus liberal oxygen for patients with traumatic injuries: follow-up of the TRAUMOX2 randomised clinical trial",
+     "journal": "Br J Anaesth",
+     "journal_full": "British journal of anaesthesia",
+     "study_type": "RCT (1-year follow-up, multicenter)",
+     "topic": "Trauma",
+     "doi": "10.1016/j.bja.2026.11.024",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43263718/"
+    },
+    {
+     "pmid": "43262844",
+     "title": "Intravenous Diltiazem vs. Metoprolol for Rate Control in Atrial Fibrillation With Heart Failure With Reduced Ejection Fraction: A Systematic Review and Meta-Analysis",
+     "journal": "J Emerg Med",
+     "journal_full": "The Journal of emergency medicine",
+     "study_type": "Meta-analysis (observational studies)",
+     "topic": "Cardiology",
+     "doi": "10.1016/j.jemermed.2026.10.019",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43262844/"
+    },
+    {
+     "pmid": "43263046",
+     "title": "Early successful advanced airway management in pediatric OHCA: A Korean i-gel-dominant EMS cohort",
+     "journal": "Am J Emerg Med",
+     "journal_full": "The American journal of emergency medicine",
+     "study_type": "Retrospective cohort (nationwide)",
+     "topic": "Prehospital & EMS",
+     "doi": "10.1016/j.ajem.2026.12.033",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43263046/"
+    },
+    {
+     "pmid": "43263048",
+     "title": "Evaluation of the extended finger counting method for adolescent weight estimation",
+     "journal": "Am J Emerg Med",
+     "journal_full": "The American journal of emergency medicine",
+     "study_type": "Retrospective diagnostic-accuracy study (multicenter)",
+     "topic": "Pediatrics",
+     "doi": "10.1016/j.ajem.2026.12.030",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43263048/"
+    },
+    {
+     "pmid": "43263047",
+     "title": "Heart rate response to nebulized albuterol in emergency department patients with COPD exacerbation",
+     "journal": "Am J Emerg Med",
+     "journal_full": "The American journal of emergency medicine",
+     "study_type": "Prospective cohort (single-center)",
+     "topic": "Airway & Respiratory",
+     "doi": "10.1016/j.ajem.2026.12.035",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43263047/"
+    }
+   ]
+  },
+  {
    "date": "2027-01-01",
    "reviewed": 6,
    "articles": [
@@ -1877,5 +1933,5 @@
    ]
   }
  ],
- "updated": "2027-01-01T03:47+00:00"
+ "updated": "2027-01-02T03:47+00:00"
 }
